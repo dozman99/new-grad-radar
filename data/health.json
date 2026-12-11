@@ -1,353 +1,353 @@
 {
- "at": "2026-12-11T00:11:06Z",
+ "at": "2026-12-11T20:02:14Z",
  "sources": {
   "simplify": {
-   "ok": true,
-   "count": 2211,
-   "at": "2026-12-11T00:05:29Z"
+   "ok": false,
+   "error": "GET https://raw.githubusercontent.com/SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json failed: HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /SimplifyJobs/New-Grad-Positions/dev/.github/scripts/listings.json (Caused by NameResolution",
+   "at": "2026-12-11T19:05:45Z"
   },
   "speedyapply_swe": {
-   "ok": true,
-   "count": 167,
-   "at": "2026-12-11T00:05:29Z"
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /speedyapply/2027-SWE-College-Jobs/main/NEW_GRAD_USA.md (Caused by NameResolutionError(\"HTTPSConnection(host='raw.githubusercontent.com', port=443): Failed to resolve 'raw.githubusercontent.com' ([Errno -",
+   "at": "2026-12-11T19:05:49Z"
   },
   "speedyapply_ai": {
-   "ok": true,
-   "count": 98,
-   "at": "2026-12-11T00:05:30Z"
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='raw.githubusercontent.com', port=443): Max retries exceeded with url: /speedyapply/2027-AI-College-Jobs/main/NEW_GRAD_USA.md (Caused by NameResolutionError(\"HTTPSConnection(host='raw.githubusercontent.com', port=443): Failed to resolve 'raw.githubusercontent.com' ([Errno -3",
+   "at": "2026-12-11T19:05:56Z"
   },
   "amazon:Amazon": {
-   "ok": true,
-   "count": 162,
-   "at": "2026-12-11T00:05:33Z"
+   "ok": false,
+   "error": "GET https://www.amazon.jobs/en/search.json failed: HTTPSConnectionPool(host='www.amazon.jobs', port=443): Max retries exceeded with url: /en/search.json?base_query=software+development+engineer+2027&country%5B%5D=USA&result_limit=100&offset=0&sort=recent (Caused by NameResolutionError(\"HTTPSConnecti",
+   "at": "2026-12-11T19:06:18Z"
   },
   "eightfold:Microsoft": {
-   "ok": true,
-   "count": 56,
-   "at": "2026-12-11T00:05:38Z"
+   "ok": false,
+   "error": "GET https://apply.careers.microsoft.com/api/pcsx/search failed: HTTPSConnectionPool(host='apply.careers.microsoft.com', port=443): Max retries exceeded with url: /api/pcsx/search?domain=microsoft.com&query=new+grad&start=0&num=50&sort_by=timestamp (Caused by NameResolutionError(\"HTTPSConnection(host",
+   "at": "2026-12-11T19:06:43Z"
   },
   "apple:Apple": {
-   "ok": true,
-   "count": 94,
-   "at": "2026-12-11T00:05:43Z"
+   "ok": false,
+   "error": "POST https://jobs.apple.com/api/v1/search failed: HTTPSConnectionPool(host='jobs.apple.com', port=443): Max retries exceeded with url: /api/v1/search (Caused by NameResolutionError(\"HTTPSConnection(host='jobs.apple.com', port=443): Failed to resolve 'jobs.apple.com' ([Errno -3] Temporary failure in ",
+   "at": "2026-12-11T19:07:05Z"
   },
   "eightfold:Netflix": {
-   "ok": true,
-   "count": 54,
-   "at": "2026-12-11T00:05:47Z"
+   "ok": false,
+   "error": "GET https://explore.jobs.netflix.net/api/apply/v2/jobs failed: HTTPSConnectionPool(host='explore.jobs.netflix.net', port=443): Max retries exceeded with url: /api/apply/v2/jobs?domain=netflix.com&query=new+grad&start=0&num=50&sort_by=timestamp (Caused by NameResolutionError(\"HTTPSConnection(host='ex",
+   "at": "2026-12-11T19:07:34Z"
   },
   "workday:Nvidia": {
    "ok": false,
-   "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "at": "2026-12-11T00:05:57Z"
+   "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: HTTPSConnectionPool(host='nvidia.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='nvid",
+   "at": "2026-12-11T19:07:55Z"
   },
   "workday:Salesforce": {
-   "ok": true,
-   "count": 201,
-   "at": "2026-12-11T00:06:10Z"
+   "ok": false,
+   "error": "POST https://salesforce.wd12.myworkdayjobs.com/wday/cxs/salesforce/External_Career_Site/jobs failed: HTTPSConnectionPool(host='salesforce.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/salesforce/External_Career_Site/jobs (Caused by NameResolutionError(\"HTTPSConnection(",
+   "at": "2026-12-11T19:08:21Z"
   },
   "greenhouse:Stripe": {
-   "ok": true,
-   "count": 725,
-   "at": "2026-12-11T00:06:11Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/stripe/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/stripe/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boar",
+   "at": "2026-12-11T19:08:42Z"
   },
   "greenhouse:Databricks": {
-   "ok": true,
-   "count": 820,
-   "at": "2026-12-11T00:06:11Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/databricks/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/databricks/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resol",
+   "at": "2026-12-11T19:09:07Z"
   },
   "greenhouse:Airbnb": {
-   "ok": true,
-   "count": 179,
-   "at": "2026-12-11T00:06:11Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/airbnb/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/airbnb/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boar",
+   "at": "2026-12-11T19:09:32Z"
   },
   "greenhouse:Pinterest": {
-   "ok": true,
-   "count": 130,
-   "at": "2026-12-11T00:06:12Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/pinterest/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/pinterest/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve",
+   "at": "2026-12-11T19:09:54Z"
   },
   "greenhouse:Roblox": {
-   "ok": true,
-   "count": 253,
-   "at": "2026-12-11T00:06:12Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/roblox/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/roblox/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boar",
+   "at": "2026-12-11T19:10:19Z"
   },
   "lever:Palantir": {
-   "ok": true,
-   "count": 309,
-   "at": "2026-12-11T00:06:13Z"
+   "ok": false,
+   "error": "GET https://api.lever.co/v0/postings/palantir failed: HTTPSConnectionPool(host='api.lever.co', port=443): Max retries exceeded with url: /v0/postings/palantir?mode=json (Caused by NameResolutionError(\"HTTPSConnection(host='api.lever.co', port=443): Failed to resolve 'api.lever.co' ([Errno -3] Tempor",
+   "at": "2026-12-11T19:10:51Z"
   },
   "greenhouse:Anthropic": {
-   "ok": true,
-   "count": 704,
-   "at": "2026-12-11T00:06:13Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/anthropic/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/anthropic/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve",
+   "at": "2026-12-11T19:11:15Z"
   },
   "ashby:OpenAI": {
-   "ok": true,
-   "count": 894,
-   "at": "2026-12-11T00:06:14Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/openai failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/openai (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ",
+   "at": "2026-12-11T19:11:48Z"
   },
   "greenhouse:Scale AI": {
-   "ok": true,
-   "count": 161,
-   "at": "2026-12-11T00:06:14Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/scaleai/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/scaleai/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'bo",
+   "at": "2026-12-11T19:12:16Z"
   },
   "greenhouse:Coinbase": {
-   "ok": true,
-   "count": 251,
-   "at": "2026-12-11T00:06:14Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/coinbase/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/coinbase/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve '",
+   "at": "2026-12-11T19:12:38Z"
   },
   "greenhouse:Robinhood": {
-   "ok": true,
-   "count": 188,
-   "at": "2026-12-11T00:06:14Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/robinhood/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/robinhood/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve",
+   "at": "2026-12-11T19:13:00Z"
   },
   "greenhouse:Datadog": {
-   "ok": true,
-   "count": 387,
-   "at": "2026-12-11T00:06:14Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/datadog/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/datadog/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'bo",
+   "at": "2026-12-11T19:13:32Z"
   },
   "workday:Capital One": {
-   "ok": true,
-   "count": 469,
-   "at": "2026-12-11T00:06:25Z"
+   "ok": false,
+   "error": "POST https://capitalone.wd12.myworkdayjobs.com/wday/cxs/capitalone/Capital_One/jobs failed: HTTPSConnectionPool(host='capitalone.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/capitalone/Capital_One/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='capitalone.w",
+   "at": "2026-12-11T19:14:01Z"
   },
   "workday:Adobe": {
    "ok": false,
-   "error": "POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs failed: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "at": "2026-12-11T00:06:37Z"
+   "error": "POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs failed: HTTPSConnectionPool(host='adobe.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/adobe/external_experienced/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='adobe.wd5.mywork",
+   "at": "2026-12-11T19:14:23Z"
   },
   "greenhouse:DoorDash": {
-   "ok": true,
-   "count": 406,
-   "at": "2026-12-11T00:06:37Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/doordashusa/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/doordashusa/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to res",
+   "at": "2026-12-11T19:14:48Z"
   },
   "greenhouse:Lyft": {
-   "ok": true,
-   "count": 144,
-   "at": "2026-12-11T00:06:37Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/lyft/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/lyft/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-a",
+   "at": "2026-12-11T19:15:10Z"
   },
   "greenhouse:Instacart": {
-   "ok": true,
-   "count": 112,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/instacart/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/instacart/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve",
+   "at": "2026-12-11T19:15:36Z"
   },
   "greenhouse:Block": {
-   "ok": true,
-   "count": 182,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/block/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/block/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards",
+   "at": "2026-12-11T19:16:02Z"
   },
   "greenhouse:Dropbox": {
-   "ok": true,
-   "count": 93,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/dropbox/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/dropbox/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'bo",
+   "at": "2026-12-11T19:16:24Z"
   },
   "greenhouse:Figma": {
-   "ok": true,
-   "count": 149,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/figma/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/figma/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards",
+   "at": "2026-12-11T19:16:50Z"
   },
   "ashby:Notion": {
-   "ok": true,
-   "count": 171,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/notion failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/notion (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ",
+   "at": "2026-12-11T19:17:19Z"
   },
   "ashby:Ramp": {
-   "ok": true,
-   "count": 185,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/ramp failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/ramp (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ([Er",
+   "at": "2026-12-11T19:17:40Z"
   },
   "ashby:Plaid": {
-   "ok": true,
-   "count": 142,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/plaid failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/plaid (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ([",
+   "at": "2026-12-11T19:18:15Z"
   },
   "greenhouse:Jane Street": {
-   "ok": true,
-   "count": 222,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/janestreet/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/janestreet/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resol",
+   "at": "2026-12-11T19:18:39Z"
   },
   "greenhouse:Hudson River Trading": {
-   "ok": true,
-   "count": 83,
-   "at": "2026-12-11T00:06:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/wehrtyou/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/wehrtyou/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve '",
+   "at": "2026-12-11T19:19:02Z"
   },
   "greenhouse:Waymo": {
-   "ok": true,
-   "count": 337,
-   "at": "2026-12-11T00:06:39Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/waymo/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/waymo/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards",
+   "at": "2026-12-11T19:19:27Z"
   },
   "lever:Zoox": {
-   "ok": true,
-   "count": 254,
-   "at": "2026-12-11T00:06:39Z"
+   "ok": false,
+   "error": "GET https://api.lever.co/v0/postings/zoox failed: HTTPSConnectionPool(host='api.lever.co', port=443): Max retries exceeded with url: /v0/postings/zoox?mode=json (Caused by NameResolutionError(\"HTTPSConnection(host='api.lever.co', port=443): Failed to resolve 'api.lever.co' ([Errno -3] Temporary fail",
+   "at": "2026-12-11T19:19:52Z"
   },
   "greenhouse:Duolingo": {
-   "ok": true,
-   "count": 64,
-   "at": "2026-12-11T00:06:39Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/duolingo/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/duolingo/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve '",
+   "at": "2026-12-11T19:20:18Z"
   },
   "ashby:Aurora": {
-   "ok": true,
-   "count": 79,
-   "at": "2026-12-11T00:06:39Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/aurora-operations-inc failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/aurora-operations-inc (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed",
+   "at": "2026-12-11T19:20:43Z"
   },
   "greenhouse:xAI": {
    "ok": false,
-   "error": "GET https://boards-api.greenhouse.io/v1/boards/xai/jobs failed: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs",
-   "at": "2026-12-11T00:06:49Z"
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/xai/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/xai/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-api",
+   "at": "2026-12-11T19:21:05Z"
   },
   "ashby:Perplexity": {
-   "ok": true,
-   "count": 146,
-   "at": "2026-12-11T00:06:49Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/perplexity failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/perplexity (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashby",
+   "at": "2026-12-11T19:21:28Z"
   },
   "ashby:Cursor": {
    "ok": false,
-   "error": "GET https://api.ashbyhq.com/posting-api/job-board/cursor failed: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor",
-   "at": "2026-12-11T00:06:58Z"
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/cursor failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/cursor (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ",
+   "at": "2026-12-11T19:21:49Z"
   },
   "ashby:Cohere": {
-   "ok": true,
-   "count": 110,
-   "at": "2026-12-11T00:06:58Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/cohere failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/cohere (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ",
+   "at": "2026-12-11T19:22:14Z"
   },
   "greenhouse:Together AI": {
-   "ok": true,
-   "count": 83,
-   "at": "2026-12-11T00:06:58Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/togetherai/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/togetherai/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resol",
+   "at": "2026-12-11T19:22:45Z"
   },
   "greenhouse:Glean": {
-   "ok": true,
-   "count": 109,
-   "at": "2026-12-11T00:06:59Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/gleanwork/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/gleanwork/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve",
+   "at": "2026-12-11T19:23:13Z"
   },
   "ashby:Sierra": {
-   "ok": true,
-   "count": 198,
-   "at": "2026-12-11T00:06:59Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/sierra failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/sierra (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com' ",
+   "at": "2026-12-11T19:23:43Z"
   },
   "greenhouse:Cloudflare": {
-   "ok": true,
-   "count": 545,
-   "at": "2026-12-11T00:06:59Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/cloudflare/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/cloudflare/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resol",
+   "at": "2026-12-11T19:24:11Z"
   },
   "workday:F5": {
    "ok": false,
-   "error": "POST https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs failed: 429 Client Error: Too Many Requests for url: https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs",
-   "at": "2026-12-11T00:07:10Z"
+   "error": "POST https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs failed: HTTPSConnectionPool(host='ffive.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ffive/f5jobs/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='ffive.wd5.myworkdayjobs.com', port=443): Fai",
+   "at": "2026-12-11T19:24:35Z"
   },
   "workday:eBay": {
    "ok": false,
-   "error": "POST https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs failed: 429 Client Error: Too Many Requests for url: https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs",
-   "at": "2026-12-11T00:07:21Z"
+   "error": "POST https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs failed: HTTPSConnectionPool(host='ebay.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ebay/apply/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='ebay.wd5.myworkdayjobs.com', port=443): Failed to ",
+   "at": "2026-12-11T19:24:58Z"
   },
   "workday:Expedia Group": {
-   "ok": true,
-   "count": 73,
-   "at": "2026-12-11T00:07:26Z"
+   "ok": false,
+   "error": "POST https://expedia.wd108.myworkdayjobs.com/wday/cxs/expedia/search/jobs failed: HTTPSConnectionPool(host='expedia.wd108.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/expedia/search/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='expedia.wd108.myworkdayjobs.com'",
+   "at": "2026-12-11T19:25:19Z"
   },
   "workday:Disney": {
    "ok": false,
-   "error": "POST https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs failed: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-   "at": "2026-12-11T00:07:37Z"
+   "error": "POST https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs failed: HTTPSConnectionPool(host='disney.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/disney/disneycareer/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='disney.wd5.myworkdayjobs.com",
+   "at": "2026-12-11T19:25:42Z"
   },
   "greenhouse:Riot Games": {
-   "ok": true,
-   "count": 192,
-   "at": "2026-12-11T00:07:37Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/riotgames/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/riotgames/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve",
+   "at": "2026-12-11T19:26:07Z"
   },
   "ashby:Patreon": {
-   "ok": true,
-   "count": 16,
-   "at": "2026-12-11T00:07:37Z"
+   "ok": false,
+   "error": "GET https://api.ashbyhq.com/posting-api/job-board/patreon failed: HTTPSConnectionPool(host='api.ashbyhq.com', port=443): Max retries exceeded with url: /posting-api/job-board/patreon (Caused by NameResolutionError(\"HTTPSConnection(host='api.ashbyhq.com', port=443): Failed to resolve 'api.ashbyhq.com",
+   "at": "2026-12-11T19:26:36Z"
   },
   "greenhouse:Fetch": {
-   "ok": true,
-   "count": 50,
-   "at": "2026-12-11T00:07:38Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/fetch/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/fetch/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards",
+   "at": "2026-12-11T19:26:58Z"
   },
   "workday:Morgan Stanley": {
    "ok": false,
-   "error": "POST https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-   "at": "2026-12-11T00:07:48Z"
+   "error": "POST https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs failed: HTTPSConnectionPool(host='ms.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ms/External/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='ms.wd5.myworkdayjobs.com', port=443): Failed to reso",
+   "at": "2026-12-11T19:27:19Z"
   },
   "workday:Bank of America": {
    "ok": false,
-   "error": "POST https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs failed: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs",
-   "at": "2026-12-11T00:08:00Z"
+   "error": "POST https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs failed: HTTPSConnectionPool(host='ghr.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/ghr/Lateral-US/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='ghr.wd1.myworkdayjobs.com', port=443): Faile",
+   "at": "2026-12-11T19:27:41Z"
   },
   "workday:Fidelity Investments": {
    "ok": false,
-   "error": "POST https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs failed: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs",
-   "at": "2026-12-11T00:08:11Z"
+   "error": "POST https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs failed: HTTPSConnectionPool(host='fmr.wd1.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/fmr/FidelityCareers/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='fmr.wd1.myworkdayjobs.com', port=4",
+   "at": "2026-12-11T19:28:06Z"
   },
   "smartrecruiters:Experian": {
-   "ok": true,
-   "count": 418,
-   "at": "2026-12-11T00:08:13Z"
+   "ok": false,
+   "error": "GET https://api.smartrecruiters.com/v1/companies/experian/postings failed: HTTPSConnectionPool(host='api.smartrecruiters.com', port=443): Max retries exceeded with url: /v1/companies/experian/postings?limit=100&offset=0 (Caused by NameResolutionError(\"HTTPSConnection(host='api.smartrecruiters.com', ",
+   "at": "2026-12-11T19:28:38Z"
   },
   "workday:Verizon": {
-   "ok": true,
-   "count": 167,
-   "at": "2026-12-11T00:08:19Z"
+   "ok": false,
+   "error": "POST https://verizon.wd12.myworkdayjobs.com/wday/cxs/verizon/verizon-careers/jobs failed: HTTPSConnectionPool(host='verizon.wd12.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/verizon/verizon-careers/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='verizon.wd12.myw",
+   "at": "2026-12-11T19:29:02Z"
   },
   "greenhouse:Axon": {
-   "ok": true,
-   "count": 470,
-   "at": "2026-12-11T00:08:19Z"
+   "ok": false,
+   "error": "GET https://boards-api.greenhouse.io/v1/boards/axon/jobs failed: HTTPSConnectionPool(host='boards-api.greenhouse.io', port=443): Max retries exceeded with url: /v1/boards/axon/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='boards-api.greenhouse.io', port=443): Failed to resolve 'boards-a",
+   "at": "2026-12-11T19:29:27Z"
   },
   "workday:Genentech": {
    "ok": false,
-   "error": "POST https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
-   "at": "2026-12-11T00:08:31Z"
+   "error": "POST https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed: HTTPSConnectionPool(host='roche.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/roche/roche-ext/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='roche.wd3.myworkdayjobs.com', port=443",
+   "at": "2026-12-11T19:29:56Z"
   },
   "workday:GE Healthcare": {
    "ok": false,
-   "error": "POST https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs failed: 429 Client Error: Too Many Requests for url: https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs",
-   "at": "2026-12-11T00:08:40Z"
+   "error": "POST https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs failed: HTTPSConnectionPool(host='gehc.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/gehc/GEHC_ExternalSite/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='gehc.wd5.myworkdayjobs.com",
+   "at": "2026-12-11T19:30:21Z"
   },
   "workday:Vanguard": {
    "ok": false,
-   "error": "POST https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs failed: 429 Client Error: Too Many Requests for url: https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
-   "at": "2026-12-11T00:08:51Z"
+   "error": "POST https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs failed: HTTPSConnectionPool(host='vanguard.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/vanguard/vanguard_external/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='vanguard.w",
+   "at": "2026-12-11T19:30:42Z"
   },
   "workday:PNC": {
    "ok": false,
-   "error": "POST https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs failed: 429 Client Error: Too Many Requests for url: https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs",
-   "at": "2026-12-11T00:09:10Z"
+   "error": "POST https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs failed: HTTPSConnectionPool(host='pnc.wd5.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pnc/External/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='pnc.wd5.myworkdayjobs.com', port=443): Failed to",
+   "at": "2026-12-11T19:31:10Z"
   },
   "workday:Stellantis": {
    "ok": false,
-   "error": "POST https://stellantis.wd3.myworkdayjobs.com/wday/cxs/stellantis/External_Career_Site_ID01/jobs failed: 429 Client Error: Too Many Requests for url: https://stellantis.wd3.myworkdayjobs.com/wday/cxs/stellantis/External_Career_Site_ID01/jobs",
-   "at": "2026-12-11T00:09:22Z"
+   "error": "POST https://stellantis.wd3.myworkdayjobs.com/wday/cxs/stellantis/External_Career_Site_ID01/jobs failed: HTTPSConnectionPool(host='stellantis.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/stellantis/External_Career_Site_ID01/jobs (Caused by NameResolutionError(\"HTTPSCon",
+   "at": "2026-12-11T19:31:32Z"
   },
   "workday:PwC": {
    "ok": false,
-   "error": "POST https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs failed: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
-   "at": "2026-12-11T00:09:34Z"
+   "error": "POST https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs failed: HTTPSConnectionPool(host='pwc.wd3.myworkdayjobs.com', port=443): Max retries exceeded with url: /wday/cxs/pwc/Global_Experienced_Careers/jobs (Caused by NameResolutionError(\"HTTPSConnection(host='pwc.wd3.mywo",
+   "at": "2026-12-11T19:31:57Z"
   },
   "smartrecruiters:AbbVie": {
-   "ok": true,
-   "count": 2100,
-   "at": "2026-12-11T00:09:39Z"
+   "ok": false,
+   "error": "GET https://api.smartrecruiters.com/v1/companies/abbvie/postings failed: HTTPSConnectionPool(host='api.smartrecruiters.com', port=443): Max retries exceeded with url: /v1/companies/abbvie/postings?limit=100&offset=0 (Caused by NameResolutionError(\"HTTPSConnection(host='api.smartrecruiters.com', port",
+   "at": "2026-12-11T19:32:21Z"
   }
  },
  "stats": {
   "active": 4968,
   "screened_in": 9648,
-  "eligible": 5195,
-  "new_this_run": 92,
-  "fetched": 15813,
-  "alerted": 25,
+  "eligible": 5207,
+  "new_this_run": 0,
+  "fetched": 0,
+  "alerted": 0,
   "classify": {
    "attempted": 50,
-   "classified": 50,
+   "classified": 18,
    "skipped_no_key": false,
    "pending": 50,
    "backend": "claude_code",
-   "calls": 50,
-   "input_tokens": 208711,
-   "output_tokens": 20046
+   "calls": 18,
+   "input_tokens": 83257,
+   "output_tokens": 6989
   }
  }
 }
