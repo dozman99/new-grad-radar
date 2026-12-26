@@ -1,343 +1,343 @@
 {
- "at": "2026-12-26T00:15:16Z",
+ "at": "2026-12-26T14:11:36Z",
  "sources": {
   "simplify": {
    "ok": true,
-   "count": 2246,
-   "at": "2026-12-26T00:05:53Z"
+   "count": 2308,
+   "at": "2026-12-26T14:05:59Z"
   },
   "speedyapply_swe": {
    "ok": true,
    "count": 171,
-   "at": "2026-12-26T00:05:53Z"
+   "at": "2026-12-26T14:05:59Z"
   },
   "speedyapply_ai": {
    "ok": true,
    "count": 85,
-   "at": "2026-12-26T00:05:53Z"
+   "at": "2026-12-26T14:05:59Z"
   },
   "amazon:Amazon": {
    "ok": true,
    "count": 177,
-   "at": "2026-12-26T00:05:57Z"
+   "at": "2026-12-26T14:06:03Z"
   },
   "eightfold:Microsoft": {
    "ok": true,
    "count": 56,
-   "at": "2026-12-26T00:06:05Z"
+   "at": "2026-12-26T14:06:06Z"
   },
   "apple:Apple": {
    "ok": true,
    "count": 113,
-   "at": "2026-12-26T00:06:24Z"
+   "at": "2026-12-26T14:06:09Z"
   },
   "eightfold:Netflix": {
    "ok": true,
    "count": 51,
-   "at": "2026-12-26T00:06:29Z"
+   "at": "2026-12-26T14:06:12Z"
   },
   "workday:Nvidia": {
    "ok": false,
    "error": "POST https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs failed: 429 Client Error: Too Many Requests for url: https://nvidia.wd5.myworkdayjobs.com/wday/cxs/nvidia/NVIDIAExternalCareerSite/jobs",
-   "at": "2026-12-26T00:06:52Z"
+   "at": "2026-12-26T14:06:32Z"
   },
   "workday:Salesforce": {
    "ok": true,
    "count": 178,
-   "at": "2026-12-26T00:07:09Z"
+   "at": "2026-12-26T14:06:43Z"
   },
   "greenhouse:Stripe": {
    "ok": true,
    "count": 721,
-   "at": "2026-12-26T00:07:10Z"
+   "at": "2026-12-26T14:06:44Z"
   },
   "greenhouse:Databricks": {
    "ok": true,
    "count": 719,
-   "at": "2026-12-26T00:07:11Z"
+   "at": "2026-12-26T14:06:45Z"
   },
   "greenhouse:Airbnb": {
    "ok": true,
    "count": 198,
-   "at": "2026-12-26T00:07:11Z"
+   "at": "2026-12-26T14:06:45Z"
   },
   "greenhouse:Pinterest": {
    "ok": true,
-   "count": 136,
-   "at": "2026-12-26T00:07:11Z"
+   "count": 135,
+   "at": "2026-12-26T14:06:45Z"
   },
   "greenhouse:Roblox": {
    "ok": true,
    "count": 254,
-   "at": "2026-12-26T00:07:12Z"
+   "at": "2026-12-26T14:06:45Z"
   },
   "lever:Palantir": {
    "ok": true,
    "count": 315,
-   "at": "2026-12-26T00:07:14Z"
+   "at": "2026-12-26T14:06:54Z"
   },
   "greenhouse:Anthropic": {
    "ok": true,
    "count": 736,
-   "at": "2026-12-26T00:07:15Z"
+   "at": "2026-12-26T14:06:55Z"
   },
   "ashby:OpenAI": {
    "ok": true,
    "count": 878,
-   "at": "2026-12-26T00:07:15Z"
+   "at": "2026-12-26T14:06:55Z"
   },
   "greenhouse:Scale AI": {
    "ok": true,
    "count": 145,
-   "at": "2026-12-26T00:07:16Z"
+   "at": "2026-12-26T14:06:55Z"
   },
   "greenhouse:Coinbase": {
    "ok": true,
    "count": 214,
-   "at": "2026-12-26T00:07:16Z"
+   "at": "2026-12-26T14:06:55Z"
   },
   "greenhouse:Robinhood": {
    "ok": true,
-   "count": 218,
-   "at": "2026-12-26T00:07:16Z"
+   "count": 217,
+   "at": "2026-12-26T14:06:56Z"
   },
   "greenhouse:Datadog": {
    "ok": true,
    "count": 375,
-   "at": "2026-12-26T00:07:16Z"
+   "at": "2026-12-26T14:06:56Z"
   },
   "workday:Capital One": {
    "ok": true,
-   "count": 446,
-   "at": "2026-12-26T00:07:31Z"
+   "count": 445,
+   "at": "2026-12-26T14:07:09Z"
   },
   "workday:Adobe": {
    "ok": false,
    "error": "POST https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs failed: 429 Client Error: Too Many Requests for url: https://adobe.wd5.myworkdayjobs.com/wday/cxs/adobe/external_experienced/jobs",
-   "at": "2026-12-26T00:08:31Z"
+   "at": "2026-12-26T14:07:21Z"
   },
   "greenhouse:DoorDash": {
    "ok": true,
    "count": 395,
-   "at": "2026-12-26T00:08:37Z"
+   "at": "2026-12-26T14:07:21Z"
   },
   "greenhouse:Lyft": {
    "ok": true,
    "count": 154,
-   "at": "2026-12-26T00:08:37Z"
+   "at": "2026-12-26T14:07:21Z"
   },
   "greenhouse:Instacart": {
    "ok": true,
    "count": 67,
-   "at": "2026-12-26T00:08:38Z"
+   "at": "2026-12-26T14:07:21Z"
   },
   "greenhouse:Block": {
    "ok": true,
    "count": 174,
-   "at": "2026-12-26T00:08:38Z"
+   "at": "2026-12-26T14:07:21Z"
   },
   "greenhouse:Dropbox": {
    "ok": true,
    "count": 82,
-   "at": "2026-12-26T00:08:38Z"
+   "at": "2026-12-26T14:07:22Z"
   },
   "greenhouse:Figma": {
    "ok": true,
    "count": 152,
-   "at": "2026-12-26T00:08:38Z"
+   "at": "2026-12-26T14:07:22Z"
   },
   "ashby:Notion": {
    "ok": true,
    "count": 174,
-   "at": "2026-12-26T00:08:38Z"
+   "at": "2026-12-26T14:07:22Z"
   },
   "ashby:Ramp": {
    "ok": true,
    "count": 178,
-   "at": "2026-12-26T00:08:39Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "ashby:Plaid": {
    "ok": true,
    "count": 126,
-   "at": "2026-12-26T00:08:39Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "greenhouse:Jane Street": {
    "ok": true,
    "count": 212,
-   "at": "2026-12-26T00:08:39Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "greenhouse:Hudson River Trading": {
    "ok": true,
    "count": 80,
-   "at": "2026-12-26T00:08:39Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "greenhouse:Waymo": {
    "ok": true,
    "count": 303,
-   "at": "2026-12-26T00:08:39Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "lever:Zoox": {
    "ok": true,
    "count": 286,
-   "at": "2026-12-26T00:08:39Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "greenhouse:Duolingo": {
    "ok": true,
    "count": 61,
-   "at": "2026-12-26T00:08:40Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "ashby:Aurora": {
    "ok": true,
    "count": 82,
-   "at": "2026-12-26T00:08:40Z"
+   "at": "2026-12-26T14:07:23Z"
   },
   "greenhouse:xAI": {
    "ok": false,
    "error": "GET https://boards-api.greenhouse.io/v1/boards/xai/jobs failed: 404 Client Error: Not Found for url: https://boards-api.greenhouse.io/v1/boards/xai/jobs",
-   "at": "2026-12-26T00:08:49Z"
+   "at": "2026-12-26T14:07:33Z"
   },
   "ashby:Perplexity": {
    "ok": true,
    "count": 152,
-   "at": "2026-12-26T00:08:49Z"
+   "at": "2026-12-26T14:07:33Z"
   },
   "ashby:Cursor": {
    "ok": false,
    "error": "GET https://api.ashbyhq.com/posting-api/job-board/cursor failed: 404 Client Error: Not Found for url: https://api.ashbyhq.com/posting-api/job-board/cursor",
-   "at": "2026-12-26T00:08:59Z"
+   "at": "2026-12-26T14:07:43Z"
   },
   "ashby:Cohere": {
    "ok": true,
    "count": 141,
-   "at": "2026-12-26T00:09:00Z"
+   "at": "2026-12-26T14:07:43Z"
   },
   "greenhouse:Together AI": {
    "ok": true,
    "count": 81,
-   "at": "2026-12-26T00:09:00Z"
+   "at": "2026-12-26T14:07:43Z"
   },
   "greenhouse:Glean": {
    "ok": true,
    "count": 111,
-   "at": "2026-12-26T00:09:00Z"
+   "at": "2026-12-26T14:07:43Z"
   },
   "ashby:Sierra": {
    "ok": true,
    "count": 195,
-   "at": "2026-12-26T00:09:00Z"
+   "at": "2026-12-26T14:07:44Z"
   },
   "greenhouse:Cloudflare": {
    "ok": true,
    "count": 542,
-   "at": "2026-12-26T00:09:01Z"
+   "at": "2026-12-26T14:07:44Z"
   },
   "workday:F5": {
    "ok": false,
    "error": "POST https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs failed: 429 Client Error: Too Many Requests for url: https://ffive.wd5.myworkdayjobs.com/wday/cxs/ffive/f5jobs/jobs",
-   "at": "2026-12-26T00:09:12Z"
+   "at": "2026-12-26T14:07:55Z"
   },
   "workday:eBay": {
-   "ok": true,
-   "count": 118,
-   "at": "2026-12-26T00:09:39Z"
+   "ok": false,
+   "error": "POST https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs failed: 429 Client Error: Too Many Requests for url: https://ebay.wd5.myworkdayjobs.com/wday/cxs/ebay/apply/jobs",
+   "at": "2026-12-26T14:08:06Z"
   },
   "workday:Expedia Group": {
    "ok": true,
    "count": 66,
-   "at": "2026-12-26T00:09:45Z"
+   "at": "2026-12-26T14:08:12Z"
   },
   "workday:Disney": {
    "ok": false,
    "error": "POST https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs failed: 429 Client Error: Too Many Requests for url: https://disney.wd5.myworkdayjobs.com/wday/cxs/disney/disneycareer/jobs",
-   "at": "2026-12-26T00:10:05Z"
+   "at": "2026-12-26T14:08:23Z"
   },
   "greenhouse:Riot Games": {
    "ok": true,
    "count": 189,
-   "at": "2026-12-26T00:10:05Z"
+   "at": "2026-12-26T14:08:24Z"
   },
   "ashby:Patreon": {
    "ok": true,
    "count": 10,
-   "at": "2026-12-26T00:10:05Z"
+   "at": "2026-12-26T14:08:24Z"
   },
   "greenhouse:Fetch": {
    "ok": true,
    "count": 46,
-   "at": "2026-12-26T00:10:06Z"
+   "at": "2026-12-26T14:08:24Z"
   },
   "workday:Morgan Stanley": {
    "ok": false,
    "error": "POST https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs failed: 429 Client Error: Too Many Requests for url: https://ms.wd5.myworkdayjobs.com/wday/cxs/ms/External/jobs",
-   "at": "2026-12-26T00:10:18Z"
+   "at": "2026-12-26T14:08:35Z"
   },
   "workday:Bank of America": {
    "ok": false,
    "error": "POST https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs failed: 429 Client Error: Too Many Requests for url: https://ghr.wd1.myworkdayjobs.com/wday/cxs/ghr/Lateral-US/jobs",
-   "at": "2026-12-26T00:10:29Z"
+   "at": "2026-12-26T14:08:56Z"
   },
   "workday:Fidelity Investments": {
    "ok": false,
    "error": "POST https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs failed: 429 Client Error: Too Many Requests for url: https://fmr.wd1.myworkdayjobs.com/wday/cxs/fmr/FidelityCareers/jobs",
-   "at": "2026-12-26T00:11:23Z"
+   "at": "2026-12-26T14:09:07Z"
   },
   "smartrecruiters:Experian": {
    "ok": true,
    "count": 367,
-   "at": "2026-12-26T00:11:26Z"
+   "at": "2026-12-26T14:09:10Z"
   },
   "workday:Verizon": {
    "ok": true,
-   "count": 156,
-   "at": "2026-12-26T00:11:31Z"
+   "count": 152,
+   "at": "2026-12-26T14:09:15Z"
   },
   "greenhouse:Axon": {
    "ok": true,
    "count": 447,
-   "at": "2026-12-26T00:11:36Z"
+   "at": "2026-12-26T14:09:15Z"
   },
   "workday:Genentech": {
    "ok": false,
    "error": "POST https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs failed: 429 Client Error: Too Many Requests for url: https://roche.wd3.myworkdayjobs.com/wday/cxs/roche/roche-ext/jobs",
-   "at": "2026-12-26T00:11:52Z"
+   "at": "2026-12-26T14:09:27Z"
   },
   "workday:GE Healthcare": {
    "ok": false,
    "error": "POST https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs failed: 429 Client Error: Too Many Requests for url: https://gehc.wd5.myworkdayjobs.com/wday/cxs/gehc/GEHC_ExternalSite/jobs",
-   "at": "2026-12-26T00:12:07Z"
+   "at": "2026-12-26T14:09:41Z"
   },
   "workday:Vanguard": {
    "ok": false,
    "error": "POST https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs failed: 429 Client Error: Too Many Requests for url: https://vanguard.wd5.myworkdayjobs.com/wday/cxs/vanguard/vanguard_external/jobs",
-   "at": "2026-12-26T00:12:22Z"
+   "at": "2026-12-26T14:09:52Z"
   },
   "workday:PNC": {
    "ok": false,
    "error": "POST https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs failed: 429 Client Error: Too Many Requests for url: https://pnc.wd5.myworkdayjobs.com/wday/cxs/pnc/External/jobs",
-   "at": "2026-12-26T00:12:35Z"
+   "at": "2026-12-26T14:10:03Z"
   },
   "workday:Stellantis": {
    "ok": false,
    "error": "POST https://stellantis.wd3.myworkdayjobs.com/wday/cxs/stellantis/External_Career_Site_ID01/jobs failed: 429 Client Error: Too Many Requests for url: https://stellantis.wd3.myworkdayjobs.com/wday/cxs/stellantis/External_Career_Site_ID01/jobs",
-   "at": "2026-12-26T00:13:02Z"
+   "at": "2026-12-26T14:10:15Z"
   },
   "workday:PwC": {
    "ok": false,
    "error": "POST https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs failed: 429 Client Error: Too Many Requests for url: https://pwc.wd3.myworkdayjobs.com/wday/cxs/pwc/Global_Experienced_Careers/jobs",
-   "at": "2026-12-26T00:13:14Z"
+   "at": "2026-12-26T14:10:27Z"
   },
   "smartrecruiters:AbbVie": {
    "ok": true,
    "count": 2100,
-   "at": "2026-12-26T00:13:38Z"
+   "at": "2026-12-26T14:10:31Z"
   }
  },
  "stats": {
-  "active": 4945,
-  "screened_in": 10896,
-  "eligible": 5962,
+  "active": 4976,
+  "screened_in": 10931,
+  "eligible": 5984,
   "new_this_run": 35,
-  "fetched": 15679,
+  "fetched": 15616,
   "alerted": 0,
   "classify": {
    "attempted": 35,
@@ -346,8 +346,8 @@
    "pending": 35,
    "backend": "claude_code",
    "calls": 35,
-   "input_tokens": 188110,
-   "output_tokens": 15832
+   "input_tokens": 152113,
+   "output_tokens": 14882
   }
  }
 }
